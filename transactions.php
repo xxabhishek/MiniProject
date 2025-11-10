@@ -255,12 +255,9 @@ $categories = $categories_result->fetch_all(MYSQLI_ASSOC);
                     <td class="transaction-actions">
                         <button class="action-btn view-btn"
                             onclick="viewTransaction(<?php echo $transaction['id']; ?>)">
-                            👁️
+                            View
                         </button>
-                        <button class="action-btn delete-btn"
-                            onclick="confirmDelete(<?php echo $transaction['id']; ?>)">
-                            🗑️
-                        </button>
+
                     </td>
                 </tr>
                 <?php endforeach; ?>
